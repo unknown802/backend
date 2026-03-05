@@ -1,0 +1,21 @@
+# FastAPI server
+fastapi
+uvicorn[standard]
+python-multipart
+
+# LLM
+ollama
+
+# RAG / embeddings
+sentence-transformers
+chromadb
+
+# ML / Computer Vision
+ultralytics
+onnxruntime
+opencv-python-headless
+Pillow
+numpy
+
+# Database
+pymongo

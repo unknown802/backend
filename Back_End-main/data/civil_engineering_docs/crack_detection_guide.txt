@@ -1,0 +1,9 @@
+Concrete cracks can indicate structural stress, shrinkage, or environmental damage.
+
+Common inspection techniques include:
+
+1. Ultrasonic Pulse Velocity Test
+2. Rebound Hammer Test
+3. Visual crack width measurement
+
+Cracks wider than 0.3 mm may require structural evaluation.
